@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvExpression"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:padding="8dp"
+        android:text=""
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:padding="8dp"
+        android:text="0"
+        android:textColor="@color/white"
+        android:textSize="48sp"
+        android:textStyle="bold" />
+
+    <!-- Memory Buttons row simplified -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp">
+        <Button style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MC" android:textColor="@color/white" android:textSize="12sp" />
+        <Button style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MR" android:textColor="@color/white" android:textSize="12sp" />
+        <Button style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="M+" android:textColor="@color/white" android:textSize="12sp" />
+        <Button style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="M-" android:textColor="@color/white" android:textSize="12sp" />
+        <Button style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MS" android:textColor="@color/white" android:textSize="12sp" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="6">
+
+        <!-- Row 1 -->
+        <Button android:text="%" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:text="CE" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnC" android:text="C" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnBack" android:text="DEL" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+        <!-- Row 2 -->
+        <Button android:text="1/x" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:text="x²" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:text="√x" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnDiv" android:text="÷" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+        <!-- Row 3 -->
+        <Button android:id="@+id/btn7" android:text="7" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn8" android:text="8" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn9" android:text="9" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnMul" android:text="×" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+        <!-- Row 4 -->
+        <Button android:id="@+id/btn4" android:text="4" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn5" android:text="5" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn6" android:text="6" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnSub" android:text="-" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+        <!-- Row 5 -->
+        <Button android:id="@+id/btn1" android:text="1" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn2" android:text="2" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn3" android:text="3" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnAdd" android:text="+" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+        <!-- Row 6 -->
+        <Button android:text="+/-" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btn0" android:text="0" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnDot" android:text="." android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_bg_number" android:textColor="@color/white" android:layout_margin="2dp"/>
+        <Button android:id="@+id/btnEqual" android:text="=" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="@color/btn_accent" android:textColor="@color/white" android:layout_margin="2dp"/>
+
+    </GridLayout>
+
+</LinearLayout>
